@@ -24,6 +24,7 @@ export type Database = {
           name: string
           subject: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -54,6 +55,7 @@ export type Database = {
           name: string
           slug: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           display_order?: number
@@ -85,6 +87,7 @@ export type Database = {
           restaurant_count: number
           slug: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -124,6 +127,7 @@ export type Database = {
           review_count: number
           slug: string
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           city_id: string
@@ -171,7 +175,7 @@ export type Database = {
           address: string
           created_at: string
           id: string
-          items: Json
+          items: NonNullable<Json>
           payment_method: string
           payment_status: string
           razorpay_order_id: string | null
@@ -182,11 +186,12 @@ export type Database = {
           user_email: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           address: string
           created_at?: string
           id?: string
-          items: Json
+          items: NonNullable<Json>
           payment_method: string
           payment_status?: string
           razorpay_order_id?: string | null
@@ -201,7 +206,7 @@ export type Database = {
           address?: string
           created_at?: string
           id?: string
-          items?: Json
+          items?: NonNullable<Json>
           payment_method?: string
           payment_status?: string
           razorpay_order_id?: string | null
@@ -234,6 +239,7 @@ export type Database = {
           review_count: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category_id?: string | null
           city_id: string
@@ -304,6 +310,7 @@ export type Database = {
           name: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -327,6 +334,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
